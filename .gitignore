@@ -1,0 +1,7 @@
+node_modules/
+server/.env
+server/backups/
+server/logs/
+server/.local-login-done
+server/scripts/local-login.mjs
+local-login.bat
